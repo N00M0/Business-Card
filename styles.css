@@ -1,0 +1,39 @@
+body {
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 100px;
+    border: 10px double #ffe5ec;
+}
+
+.card {
+    width: 400px;
+    height: 300px;
+    /* 
+    Challenge:
+    Replace the two margin properties with a 
+    single margin shorthand.
+    */
+    margin: auto;
+    
+    padding: 40px;
+    display: block;
+    text-align: center;
+    background-color: #01200f;
+    color: #ffe5ec;
+    border: 10px double #ffe5ec;
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
+.italic {
+    font-style: italic;
+}
+
